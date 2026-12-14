@@ -59,7 +59,7 @@ Keep your composure, and memorize these every day.
 npx skills add LogicCuteGuy/logiccuteguy_rules
 ```
 
-Skill file: [ai_skill/logiccuteguy-rule/SKILL.md](ai_skill/logiccuteguy-rule/SKILL.md)
+Skill file: [skills/logiccuteguy-rule/SKILL.md](skills/logiccuteguy-rule/SKILL.md)
 
 ## Last words
 

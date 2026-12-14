@@ -59,7 +59,7 @@
 npx skills add LogicCuteGuy/logiccuteguy_rules
 ```
 
-ไฟล์ skill: [ai_skill/logiccuteguy-rule/SKILL.md](ai_skill/logiccuteguy-rule/SKILL.md)
+ไฟล์ skill: [skills/logiccuteguy-rule/SKILL.md](skills/logiccuteguy-rule/SKILL.md)
 
 ## ทิ้งท้าย
 
