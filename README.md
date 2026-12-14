@@ -53,6 +53,15 @@ Keep your composure, and memorize these every day.
 5. Do not run from problems. If one takes too much out of you, consult someone. Do not let it slide.
 6. Check everything that can be checked, with no leniency.
 
+## My work vision
+
+Work that anyone can check, in code and everything else.
+
+- Start small. Grow it once it works.
+- Give a reason for every choice, with evidence. Without evidence, call it a guess.
+- Say what is broken, unfinished or unchecked.
+- Ask for help instead of forcing it.
+
 ## Use with your AI agent
 
 ```sh
